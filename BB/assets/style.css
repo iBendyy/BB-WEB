@@ -1,0 +1,473 @@
+body{
+    display: flex;
+}
+
+.bcadenas{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 150px;
+    
+}
+
+.bbling{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+
+.contacto{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 1500px;
+}
+
+.pulseras{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 238px;
+}
+
+
+.hof{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 1590px;
+}
+
+.dijes{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 320px;
+}
+
+.anillos{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 380px;
+}
+
+.nav{
+    position: absolute;
+    margin-top: -7px;
+    border: solid;
+    width: 1800px;
+    height: 80px;
+    margin-left: 50px;
+    z-index: 10; 
+}
+
+.footer{
+    position: absolute;
+    margin-top: 1200px;
+    border: solid;
+    background-color: black;
+    width: 1800px;
+    height: 450px;
+    margin-left: 50px;
+}
+
+.logo{
+    margin-top: 5px;
+    margin-left: 10px;
+    width: 70px;
+    height: 70px;
+}
+
+.cubana{
+    width: 200px;
+    height: 250px;
+}
+.calaca{
+    width: 200px;
+    height: 250px;
+}
+
+.mark{
+    width: 200px;
+    height: 250px;
+}
+
+.cubanadorada{
+    width: 200px;
+    height: 250px;
+}
+
+.bone{
+    width: 200px;
+    height: 250px;
+}
+
+.rope{
+
+    width: 200px;
+    height: 250px;
+}
+
+.roped{
+    width: 200px;
+    height: 250px;
+}
+
+.rosario{
+    width: 200px;
+    height: 250px;
+}
+
+.tennis{
+    width: 200px;
+    height: 250px;
+}
+
+.tenisd{
+    width: 200px;
+    height: 250px;
+}
+
+.t2{
+    margin-top: 400px;
+    margin-left: -1745px;
+    border: solid;  
+    width: 200px;
+    height: 250px;
+}
+
+.t3{
+    margin-top: 400px;
+    margin-left: 50px;
+    border: solid;  
+    width: 200px;
+    height: 250px;
+}
+
+.tarjeta{
+    margin-top: 100px;
+    margin-left: 50px;
+    border: solid;  
+    width: 200px;
+    height: 250px;
+}
+
+.botonc{
+    position: absolute;
+    margin-top: 260px;
+    margin-left: -125px;
+}
+
+.carrito{
+    position: absolute;
+    margin-top: 19px;
+    margin-left: 1450px;
+}
+
+.huesos{
+    width: 200px;
+    height: 250px;
+}
+
+.pruse{
+    width: 200px;
+    height: 250px;
+}
+
+.ptennis{
+    width: 200px;
+    height: 250px;
+}
+
+.rosa{
+    width: 200px;
+    height: 250px;
+}
+
+.pubana{
+    width: 200px;
+    height: 250px;
+}
+
+.eslogan{
+    position: absolute;
+    margin-top: 6px;
+    margin-left: 700px;
+}
+
+.minilogo{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: 1200px;
+}
+
+.minilogo2{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: 620px;
+}
+
+.angel{
+    width: 200px;
+    height: 250px;
+}
+
+.cruz{
+    width: 200px;
+    height: 250px;
+}
+
+.cubano{
+    width: 200px;
+    height: 250px;
+}
+
+.tennisring{
+    width: 200px;
+    height: 250px;
+}
+
+.cora{
+    width: 200px;
+    height: 250px;
+}
+
+.lengua{
+    width: 200px;
+    height: 250px;
+}
+
+.alasalaa{
+    width: 200px;
+    height: 250px;
+}
+
+.bat{
+    width: 200px;
+    height: 250px;
+}
+
+.evilj{
+    width: 200px;
+    height: 250px;
+}
+
+.jesus{
+    width: 200px;
+    height: 250px;
+}
+
+.Ken{
+    width: 200px;
+    height: 250px;
+}
+
+.key{
+    width: 200px;
+    height: 250px;
+}
+
+.drosa{
+    width: 200px;
+    height: 250px;
+}
+
+.serp{
+    width: 200px;
+    height: 250px;
+}
+
+.cruz{
+    width: 200px;
+    height: 250px;
+}
+
+.tennisruz{
+    width: 200px;
+    height: 250px;
+}
+
+.yvl{
+    width: 200px;
+    height: 250px;
+}
+
+.thof{
+    margin-top: 100px;
+    margin-left: 50px;
+    border: solid;  
+    width: 400px;
+    height: 450px;
+}
+
+.yeat{
+    width: 400px;
+    height: 450px;
+}
+
+.kencarson{
+    width: 400px;
+    height: 450px;  
+}
+
+.carti{
+    width: 400px;
+    height: 450px;
+}
+
+
+.kken{
+    width: 400px;
+    height: 450px;
+}
+
+.thof2{
+    margin-top: 650px;
+    margin-left: -1770px;
+    border: solid;  
+    width: 400px;
+    height: 450px;
+}
+
+.kenpulse{
+    width: 400px;
+    height: 450px;
+}
+
+.thof3{
+    margin-top: 650px;
+    margin-left: 47px;
+    border: solid;  
+    width: 400px;
+    height: 450px;
+}
+
+.snot{
+    width: 400px;
+    height: 450px;
+}
+
+.drake{
+    width: 400px;
+    height: 450px;
+}
+
+.drakea{
+    width: 400px;
+    height: 450px;
+}
+
+.des{
+    color: aliceblue;
+}
+.desc{
+    color: rgb(140, 255, 0);
+}
+
+.logofoot{
+    width: 250px;
+    height: 250px;
+}
+
+.copy{
+    color: rgb(229, 227, 227);
+    margin-top: -40px;
+    margin-left: 220px;
+}
+
+.c{
+    position: relative;
+    z-index: 1;
+    margin: 110px;
+    width: 1800px;
+    height: 1130px;
+}
+
+.carousel-item{
+    margin-top: -38px;
+    margin-left: -60px;
+}
+
+
+.yo{
+    margin-top: 100px;
+    margin-left: 50px;
+    border: solid;
+    width: 1800px;
+    height: 450px;
+}
+
+.yof{
+    margin-top: 20px;
+    margin-left: 10px;
+    width: 350px;
+    height: 400px;
+}
+.nombre{
+    margin-top: -400px;
+    margin-left: 400px;
+    color: rgb(0, 0, 0);
+}
+
+.mision{
+    margin-top: 50px;
+    margin-left: 400px;
+    color: rgb(0, 0, 0);
+}
+
+.vision{
+    margin-top: 20px;
+    margin-left: 400px;
+    color: rgb(0, 0, 0);
+}
+
+.tp{
+    position: absolute;
+    margin-top: 600px;
+    margin-left: 50px;
+    color: rgb(0, 0, 0);
+}
+
+.pedido{
+    border: solid ;
+    width: 220px;
+    height: 300px;
+    position: absolute;
+    margin-top: 670px;
+    margin-left: 100px;
+    color: rgb(0, 0, 0);
+}
+
+.enviar{
+    border-radius: 5px;
+    position: absolute;
+    margin-top: 40px;
+    margin-left: -110px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(0, 255, 106);
+    width: 90px;
+    height: 40px;
+}
+
+#carrito{
+    position: absolute;
+    border: solid ;
+    width: 1800px;
+    height: 300px;
+    margin-top: 170px;
+    margin-left: 50px;
+    color: rgb(0, 0, 0);
+}
+.eddc{
+    margin-top: 120px;
+    margin-left: 50px; 
+}
+
+.botonComprar{
+    border-radius: 5px;
+    margin-top: 500px;
+    margin-left: 810px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(0, 255, 106);
+    width: 90px;
+    height: 40px;
+}
